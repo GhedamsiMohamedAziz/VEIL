@@ -44,7 +44,7 @@ and downgraded it.
 ## Quick start
 
 ```bash
-git clone <this repo> && cd VEIL
+git clone https://github.com/GhedamsiMohamedAziz/VEIL.git && cd VEIL
 uv venv --python 3.12 .venv            # or python -m venv .venv
 .venv/bin/pip install -e ".[dev,camera]"
 
@@ -444,7 +444,7 @@ between sessions exceeds the effect.
 ## Development
 
 ```bash
-.venv/bin/python -m pytest -q                 # 107 tests
+.venv/bin/python -m pytest -q                 # full suite
 .venv/bin/python -m pytest -q -m "not slow"   # skip tests needing model weights
 cd web && npx tsc --noEmit && npm run build
 ```
@@ -464,4 +464,3 @@ Detector weights are third-party (torchvision, BSD-3-Clause, COCO). VEIL runs
 only against open models it is authorised to test, on data the operator has
 recorded a basis for holding. Datasets containing identifiable people require
 a recorded consent basis before they can be created.
-# VEIL
